@@ -1,0 +1,101 @@
+/* Shared flight and sightseeing controls */
+#orbit.economy .glassPanel,#orbit.economy #callout,#orbit.economy #lesson{backdrop-filter:none;background-color:#0a131fee}
+#orbit.economy.cruising #tourRoot #tourCompass{filter:none}
+#orbit.economy .hud,#orbit.economy #tourRoot{text-shadow:0 1px 2px #000}
+#orbit header{display:grid;grid-template-columns:max-content 1fr max-content;gap:16px}#orbit #destination{position:static;transform:none;justify-self:center;margin:0}#orbit header nav{gap:3px}#orbit nav button:not(.square){padding:0 10px;font-size:14px}#orbit nav #tourEnter{color:#a4e5ff;background:#162737;border:1px solid #86d3f634;border-radius:8px}#orbit nav #tourEnter:hover{background:#203849}#orbit .brand span{letter-spacing:1.6px}#orbit nav #quickTrials{width:auto}#orbit nav #quickTrials span{display:inline}#orbit #displayGear svg{width:18px}#orbit nav button.square{width:36px}#displayPanel{width:408px}.displayPick{display:flex;gap:9px;margin:18px 0}.displayPick button{flex:1;background:#141c27;border:1px solid var(--line);font-size:14px}.displayPick button[aria-pressed=true],.displayPick button:hover{border-color:#ff98598c;background:#3d251b;color:#ffab7e}#budgetLabel{font:15px var(--mono),'Microsoft YaHei';color:#d4e9fc}#displayPanel .fine{font-size:13px;color:#a4b3c3}
+#orbit.cruising footer,#orbit.cruising #overlay,#orbit.cruising #cameraRow,#orbit.cruising #sticks,#orbit.cruising #readouts,#orbit.cruising aside,#orbit.cruising #callout,#orbit.cruising #report,#orbit.cruising #lesson,#orbit.cruising #records,#orbit.cruising #experiments,#orbit.cruising #quickTrials,#orbit.pure #tourRoot,#orbit.pure #tourDeck,#orbit.pure header{display:none!important}
+#orbit.cruising #destination{position:absolute;left:50%;transform:translateX(-50%)}#orbit.cruising header{display:flex}#orbit.cruising .shade{background:linear-gradient(180deg,#030912b0,transparent 31%,transparent 65%,#060913c9),linear-gradient(90deg,#01040d40,transparent 25%,transparent 75%,#06091235)}#tourRoot{position:absolute;inset:0;pointer-events:none;text-shadow:0 2px 9px #010811}#tourRoot button{pointer-events:auto}
+#tourRead,#tourCompass,#miniMap,#tourNote,#touchTour,#tourCams{position:absolute}#tourRead{left:var(--side);top:8%;display:grid;gap:5px}#tourRead label{font-size:14px;color:#c5d1df}#tourRead b{font:500 clamp(23px,min(2.4vw,4.2vh),42px)/1.2 var(--num)}#tourRead b+label{margin-top:21px}#tourCompass{left:50%;top:5%;transform:translateX(-50%);text-align:center;width:224px}#heading{font:500 19px var(--num),'Microsoft YaHei'}#tape{height:10px;position:relative;margin:9px 0 5px;mask-image:linear-gradient(90deg,transparent,black 23%,black 78%,transparent);background:repeating-linear-gradient(to right,#dae4f0cb 0 1px,transparent 1px 10px) bottom /10px 5px repeat-x,repeating-linear-gradient(to right,#f0f5ffa8 0 1px,transparent 1px 30px) bottom/30px 10px repeat-x}#tape i{position:absolute;top:0;left:50%;background:var(--sun);width:3px;height:12px}#coords{color:#c1d4e6;font:14px var(--mono);white-space:pre}#miniMap{right:var(--side);top:7%;overflow:hidden;display:block;width:clamp(160px,15vw,263px);height:auto;border:1px solid #ffffff38;padding:0;background:#070e19d6}#flightMap{width:100%;aspect-ratio:2;height:auto}#sector{color:#e1edf9;display:block;padding:5px 0;font-size:12px}#tourNote{bottom:6%;left:50%;transform:translateX(-50%);border-radius:7px;color:#ebf3ff;background:#080f19cc;padding:7px 12px;font-size:13px;white-space:pre;z-index:1}#touchTour,#tourCams{left:var(--side);right:var(--side);display:flex;align-items:center;gap:9px;bottom:4%}#touchTour{bottom:14%;justify-content:space-between}#touchTour div{display:flex;gap:8px}#touchTour button{width:48px;height:46px;touch-action:none;user-select:none;background:#050e19bc;border:1px solid #ffffff3b}#touchTour [data-tour-key=left] .ic,#touchTour [data-tour-key=rise] .ic{transform:rotate(180deg)}#touchTour button.held,#touchTour button:hover{background:#f48b50;color:#131a24}#tourCams>button{font-size:13px}#tourCams .ic{height:17px;width:17px}
+#tourDeck{padding:0 var(--side) max(19px,env(safe-area-inset-bottom));background:#080c12;border-top:1px solid #ffffff20}#tourDeck .tourLine,.tourKeys,.travel,.tourKeys>div,#throttleTour{display:flex;align-items:center;gap:10px}#tourDeck .tourLine{height:54px;font-size:14px;color:#9eafc3}#tourDeck .tourLine button{font-size:14px;color:#aee3ff;padding:0 8px;height:34px;border-radius:7px}#tourDeck .tourLine #openMap{margin-left:-8px}#routeLabel{margin-left:12px;border-left:1px solid var(--line);padding-left:20px}#mileage{font-family:var(--mono)}#tourDeck .tourKeys{display:grid;grid-template-columns:1fr auto 1fr;gap:16px}#levelPresets{height:var(--ctl);width:max-content;gap:3px;padding:4px;border-radius:9px}#levelPresets button{height:100%;border-radius:6px;padding-inline:clamp(10px,1.8vw,38px);font-size:14px}#levelPresets button[aria-pressed=true]{background:#29384a;color:white}#tourDeck .travel button{height:var(--ctl)}#tourPause{width:clamp(138px,14vw,208px)}#tourExit{background:#141a23;border-color:var(--line)}#tourExit:hover{background:#232e3c}#throttleTour{justify-self:end;width:min(23vw,340px);gap:5px}#throttleTour button{width:34px;padding:0;height:36px;flex:none}#tourThrottle{--sun:#9cdfff}#tourHelp .ic,#openMap .ic{width:17px}#tourDeck .tourLine #tourHelp{margin-right:-7px;color:#b2bfcc}
+#moonMap{width:810px;padding:24px}#atlasBox{border-radius:12px;overflow:hidden;border:1px solid #7894b34f}#globalMap{cursor:crosshair;touch-action:manipulation;width:100%;height:auto;aspect-ratio:2}#places{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}#places button{font-size:13px;height:31px;border-radius:6px;background:#ffffff0a;color:#c4d4e5;padding:0 11px;border:1px solid #fff1}#places button[aria-pressed=true],#places button:hover{color:#ffb982;background:#ff995811;border-color:#ffac7177}#navSummary{display:flex;align-items:baseline;justify-content:space-between;gap:5px;flex-wrap:wrap}#spotName{font-size:17px}#spotPos{white-space:pre;color:#c0cddb;font:14px var(--mono)}#moonMap p{font-size:12px;margin-top:12px;color:#adbdcf}#moonMap .credit{font-size:11px;margin-top:5px;color:#8796a5;line-height:1.5}#howTour{width:512px}#howTour dl{margin:20px 0;padding:18px 0;border-block:1px solid var(--line)}#howTour .fine{color:var(--muted);font-size:12px}#tourContinue{width:100%;margin-top:18px}
+@media(max-width:1260px){#orbit nav #quickTrials span,#orbit nav #records span{display:none}#orbit .brand span{display:none}#orbit header nav button:not(.square){padding:0 9px}#tourNote{bottom:15%}}
+@media(max-width:990px){#orbit header{gap:8px}#orbit nav #tourEnter span{display:inline}#orbit nav #tourEnter{width:auto;font-size:13px}#orbit #destination{gap:6px;padding-inline:4px}#orbit nav .ic{width:17px;height:17px}#orbit header nav{gap:1px}#orbit header nav button:not(.square){padding:0 7px}#orbit nav button.square{width:32px}#tourCams .views button{padding-inline:10px}#tourRead label{font-size:12px}#tourRead b{font-size:22px}#tourNote{font-size:12px}}
+@media(max-width:760px){#orbit header{padding-inline:3vw;gap:6px}#orbit header #destination{justify-self:start}#orbit header nav button:not(.square),#orbit header nav button.square{width:33px;height:35px;padding:0}#orbit nav #tourEnter span,#orbit header .brand span,#orbit .divider,#orbit #fullscreen{display:none}#orbit.cruising header #tourEnter span{display:none}#orbit.cruising #destination{position:static;transform:none;margin-right:auto}#orbit .switchSet button{padding-inline:3px}#tourRead{top:5%;left:4vw}#tourRead b+label{margin-top:9px}#tourRead b{font-size:17px}#tourRead label{font-size:11px}#tourCompass{top:4%;width:110px}#coords{font-size:10px;white-space:normal;display:block}#heading{font-size:15px}#miniMap{top:5%;width:23vw;right:4vw}#sector{font-size:10px;padding:2px}#touchTour{bottom:15%}#touchTour button{width:43px;height:43px}#tourCams{bottom:3%;gap:6px}#tourCams button{height:36px;padding-inline:10px}#tourCams .views button{padding:0 8px;height:29px}#tourCams .ic{width:15px}#tourCams .views button span,#tourCams:has(#tourHome:not([hidden])) #sunSwitch span{display:none}#tourNote{bottom:25%;font-size:11px}#tourDeck .tourLine{height:39px;font-size:12px;gap:4px}#tourDeck .tourLine button{font-size:12px}#mileage{display:none}#routeLabel{margin-left:3px;padding-left:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#tourDeck .tourKeys{grid-template-columns:1fr auto;gap:8px 12px}#tourDeck{padding-bottom:max(12px,env(safe-area-inset-bottom))}#throttleTour{grid-column:1/-1;grid-row:1;width:100%;height:30px}#levelPresets{height:42px}#levelPresets button{font-size:12px;padding-inline:10px}#tourDeck .travel button{height:42px;font-size:13px}#tourDeck .travel{gap:6px}#tourPause{width:auto;padding:0 10px}#tourExit{width:37px;padding:0}#tourExit span{display:none}#moonMap{padding:16px}#places{gap:5px}#places button{font-size:12px;height:30px;padding-inline:8px}#spotName{font-size:15px}#spotPos{font-size:12px}#howTour dl{gap:11px 9px}#howTour dt,#howTour dd{font-size:12px}}
+@media(max-width:475px){#orbit header #records{display:inline-flex}#orbit.cruising header #records{display:none}#orbit header #destination{font-size:12px}#orbit header nav button:not(.square),#orbit header nav button.square{width:31px}#orbit .switchSet button,.switchSet button{gap:4px;font-size:12px;padding-inline:4px}#orbit .switchSet .ic,.switchSet .ic{width:14px}}
+@media(max-width:419px){#orbit header #records{display:inline-flex}#orbit header .brand strong{display:none}#orbit header nav{gap:1px}#orbit header nav button:not(.square),#orbit header nav button.square{width:30px}#orbit header .brand>svg{width:29px}#orbit.cruising header #records{display:none}#orbit.cruising header .brand strong{display:block}}
+@media(max-width:377px){#orbit header nav button:not(.square),#orbit header nav button.square{width:27px}#levelPresets button{padding-inline:7px}#tourDeck .travel button{font-size:12px}#tourPause .ic{display:none}#tourRead b{font-size:15px}#tourCams #sunSwitch span,.switchSet .ic{display:none}#tourCams .views button{padding-inline:7px}#tourNote{font-size:10px}}
+@media(max-height:570px) and (min-width:541px){#orbit header{height:42px;gap:4px}#orbit #destination{font-size:12px}#orbit header nav button:not(.square),#orbit header nav button.square{width:31px;height:33px;padding:0}#orbit nav #tourEnter span,#orbit header .brand span,#orbit .divider{display:none}#tourRead{top:6%}#tourRead b{font-size:17px}#tourRead b+label{margin-top:4px}#miniMap{top:4%;width:118px}#tourCompass{top:4%}#touchTour{bottom:22%}#touchTour button{height:35px;width:38px}#tourNote{bottom:22%;font-size:11px}#tourCams{bottom:4%}#tourCams button,#tourCams .views button{height:29px;font-size:12px}#tourCams .views span{display:none}#tourDeck{padding-bottom:6px}#tourDeck .tourLine{height:33px;font-size:12px}#tourDeck .tourKeys{display:grid;grid-template-columns:1fr auto 1fr;gap:8px}#tourDeck #levelPresets,#tourDeck .travel button{height:36px}#tourDeck #levelPresets button{font-size:12px;padding-inline:9px}#tourExit span{display:none}#tourPause{width:95px;padding:0;font-size:12px}#throttleTour{grid-column:3;grid-row:1;width:100%}#tourExit{width:35px;padding:0}#tourCompass #tape{margin:3px auto}#tourCompass #coords{font-size:11px}}
+#orbit #miniMap #flightMap,#globalMap{display:block}#orbit.cruising header #quickTrials,#orbit.cruising header #records,#orbit.cruising header #experiments{display:none}#orbit.cruising #destination{justify-self:center}#orbit.cruising #tourRoot #tourCompass{filter:drop-shadow(0 2px 6px #030912)}#orbit.cruising #tourNote{background:#080f19c9}
+@media(max-width:760px){#orbit header nav #tourEnter{width:32px;min-width:32px}#orbit header nav #displayGear{width:30px}#orbit header #tourEnter svg.ic{width:17px}#orbit header #destination{white-space:nowrap;gap:3px}#orbit header .brand>svg{margin:0}}
+@media(max-width:360px){#orbit header nav #tourEnter{width:27px;min-width:27px}#orbit header nav #displayGear{width:27px}#orbit header nav{gap:0}}
+#throttleTour label{font-size:13px;color:#aec2d7;white-space:nowrap}
+#tourThrottle{min-width:0;flex:1}
+#tourNote{pointer-events:none}
+@media(max-height:570px) and (min-width:541px){#orbit{min-height:0}#orbit header .brand>svg{height:30px}}
+@media(min-width:761px){#tourNote{bottom:5%}}
+@media(max-width:760px) and (min-height:571px){#tourNote{bottom:calc(15% + 6px);padding-inline:7px}}
+@media(max-width:540px) and (max-height:570px){#tourNote{bottom:calc(15% + 6px);padding-inline:5px}}
+@media(max-height:570px) and (min-width:541px){#tourNote{bottom:4%}#throttleTour label{display:none}}
+@media(min-width:380px) and (max-width:990px){
+ #orbit:not(.cruising) header nav #tourEnter{width:auto;padding-inline:6px;gap:4px}
+ #orbit:not(.cruising) header nav #tourEnter::after{content:'巡游';font-size:12px}
+ #orbit:not(.cruising) header nav #tourEnter span{display:none}
+}
+#moonMap{width:786px;background:linear-gradient(145deg,#151f29,#0a1017 68%)}
+#moonMap .dialogHead{margin-bottom:8px}
+#atlasTabs,#paths,#passageTitle{display:flex;align-items:center;gap:8px}
+#atlasTabs{border-bottom:1px solid #fff2;margin-bottom:12px;justify-content:flex-start}
+#atlasTabs button{width:auto;min-width:max-content;border-radius:0;border-bottom:2px solid transparent;height:39px;color:#a4b7c9;font-size:14px;gap:6px}
+#atlasTabs .ic,#pathFinder .ic,#nextSight .ic{width:16px;height:16px}
+#atlasTabs button[aria-pressed=true]{border-bottom-color:#ffc390;color:#ffd3ad}
+#atlasTabs small{color:#97e5cd;font:12px var(--mono)}
+#paths{margin:16px 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+#paths button{height:40px;background:#19222f;color:#b6cadc;border:1px solid #fff1;font-size:14px}
+#paths button[aria-pressed=true]{background:#152e32;border-color:#87dcc678;color:#9cf3d9}
+#pathData{font:13px var(--mono);color:#97e5cd}
+#passageTitle{justify-content:space-between;flex-wrap:wrap}
+#moonMap #pathNames{margin-top:6px;color:#c4d4e5}
+#moonMap #fieldNote{margin:6px 0 0;line-height:1.65;color:#bcc9d6}
+#moonMap #places{gap:5px;margin:12px 0}
+#moonMap #places button{font-size:12px;padding:0 8px;height:29px}
+#places button.visited:before{content:'✓';font-size:12px;color:#81e4c8}
+#moonMap .credit{margin-top:12px}
+#albumPanel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+#albumPanel button{height:auto;display:grid;text-align:left;justify-content:stretch;gap:4px;padding:0 0 10px;min-width:0;overflow:hidden;background:#17222c;border:1px solid #fff1;border-radius:7px}
+#albumPanel img{width:100%;aspect-ratio:16/9}
+#albumPanel button strong,#albumPanel button small{margin-inline:10px;white-space:normal}
+#albumPanel button strong{font-size:14px;margin-top:5px;font-weight:500}
+#albumPanel button small{font-size:12px;color:#91d8c9}
+#albumPanel button.unseen{display:flex;flex-direction:column;justify-content:center;align-items:start;min-height:92px;background:#ffffff03}
+#albumPanel button.unseen .ic{margin:10px 10px 0;color:#8197b1}
+#albumPanel button.unseen small{color:#91a2b6}
+#albumPanel button:hover{border-color:#98d9ce99}
+#tourRoot #nextSight,#discovery{position:absolute;left:var(--side);top:45%;background:transparent;white-space:nowrap;pointer-events:none;text-shadow:0 1px 5px #020710}
+#tourRoot #nextSight{pointer-events:auto;border:0;color:#c7f4e7;font-size:13px;padding:0;height:34px;top:36%;gap:6px}
+#nextSight i{display:flex}
+#discovery{display:grid;gap:6px;border-left:2px solid #9aead6;padding-left:12px;color:white}
+#discovery small{color:#9ff1dd;font:12px var(--mono),'Microsoft YaHei'}
+#discovery strong{font:19px 'Microsoft YaHei'}
+#routeLabel{min-width:0;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+#tourDeck .tourLine button{flex-shrink:0}
+@media(max-width:1000px){
+ #tourRoot #nextSight{top:41%;font-size:11px}
+ #discovery{top:51%}
+ #tourDeck .tourLine{gap:4px}
+}
+@media(max-width:760px){
+ #albumPanel{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+ #albumPanel button strong{font-size:12px}
+ #albumPanel button small{font-size:10px}
+ #paths{gap:4px}#paths button{font-size:12px;padding:0 2px;white-space:normal;line-height:1.35}
+ #tourRoot #nextSight{top:30%;font-size:11px}
+ #discovery{top:26%;gap:3px;padding-left:7px}
+ #tourRoot:has(#discovery:not([hidden])) #nextSight{display:none}#discovery strong{font-size:14px}#discovery small{font-size:10px}
+ #atlasTabs{gap:4px}#atlasTabs button{font-size:12px;padding:0 5px;gap:4px}
+ #tourDeck .tourLine #pathFinder{padding-inline:4px}
+ #tourDeck #pathFinder .ic{display:none}
+}
+@media(max-width:430px){
+ #atlasTabs .ic{display:none}#atlasTabs button{min-width:0;width:auto;padding-inline:5px}
+ #tourDeck .tourLine #openMap{font-size:0;gap:0;margin-left:-4px;padding-inline:4px}
+ #tourDeck #routeLabel{font-size:11px}
+ #tourDeck .tourLine #tourHelp{padding-inline:4px}
+ #moonMap #places button{font-size:11px;height:28px;padding:0 5px}
+}
+@media(max-height:570px){
+ #tourRoot #nextSight{display:none}
+ #discovery{left:auto;right:var(--side);top:46%}
+ #discovery strong{font-size:13px}
+ #moonMap #atlasBox{max-width:440px;margin:auto}
+}
+@media(max-height:420px){#discovery{display:none}}

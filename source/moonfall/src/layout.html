@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#05070b">
+<meta name="color-scheme" content="dark">
+<title>泊月 · MOONFALL — 月面着陆模拟器</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle fill='%23ff8043' cx='20' cy='20' r='17'/%3E%3Ccircle fill='%2305070b' cx='26' cy='15' r='14'/%3E%3C/svg%3E">
+<style>__CSS__</style>
+</head>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6c-2-2-6-2.6-10-1.7v15c3.8-1.1 7.7-.6 10 1 2.3-1.6 6.2-2.1 10-1v-15c-4-.9-8-.3-10 1.7v14"/></symbol>
+<symbol id="i-full" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></symbol>
+<symbol id="i-small" viewBox="0 0 24 24"><path d="M4 9h5V4m11 5h-5V4M4 15h5v5m11-5h-5v5"/></symbol>
+<symbol id="i-muted" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16.5 9.5l5 5m0-5-5 5"/></symbol>
+<symbol id="i-volume" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 8q4 4 0 8m3-11q7 7 0 14"/></symbol>
+<symbol id="i-pair" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="M12 5v14m-7-5 2-3 2 3m6-3 2 3 2-3"/></symbol>
+<symbol id="i-angle" viewBox="0 0 24 24"><path d="M20 19H3L17 5M9 13q3 2 3 6"/></symbol>
+<symbol id="i-alt" viewBox="0 0 24 24"><path d="M3 20h18M12 3v13m-4-4 4 4 4-4M8 7l4-4 4 4"/></symbol>
+<symbol id="i-v" viewBox="0 0 24 24"><path d="M12 3v17M6 14l6 6 6-6"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M3 12h17m-6-6 6 6-6 6"/></symbol>
+<symbol id="i-auto" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3"/></symbol>
+<symbol id="i-joy" viewBox="0 0 24 24"><path d="M8 7h8c3 0 4.2 2.4 5 6l1 5c0 2-2.4 3.2-4.1 1.4l-3-3.3H9l-3 3.3C4.1 21.2 2 20 2 18l1-5c.8-3.6 2-6 5-6Z"/><path d="M6 11.5h4M8 9.5v4m7-1h.3M18 10h.3"/></symbol>
+<symbol id="i-back" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 2-6l-2 3m0-6v6h6"/></symbol>
+<symbol id="i-rewind" viewBox="0 0 24 24"><path d="M11 6 3 12l8 6zM21 6l-8 6 8 6z"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M6 4.8Q6 3 7.8 4L20 11q1.7 1 0 2L7.8 20Q6 21 6 19Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24"><path d="M6 5h4v14H6zM14 5h4v14h-4z" fill="currentColor"/></symbol>
+<symbol id="i-bolt" viewBox="0 0 24 24"><path d="M14 2 4 14h7l-1 8 10-12h-7z"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M2 18 9 7l4 6 3-4 6 9zM6 12l3 1 2-2"/><circle cx="17.5" cy="5" r="1.4"/></symbol>
+</defs></svg>
+<div id="game">
+<header>
+  <div class="brand"><svg width="44" height="44" viewBox="0 0 46 46" aria-hidden="true"><circle cx="23" cy="23" r="16" fill="#ff8145"/><circle cx="28" cy="18" r="13.3" fill="#06080d"/><path d="M11 23C-16 48 33 28 42 10 45 4 39 6 36 7" stroke="#fcf5e7" stroke-width="1.75" fill="none"/><circle cx="37.8" cy="15.7" r="2.3" fill="#fff2e4"/></svg><strong>泊月</strong><span>MOONFALL</span></div>
+  <div class="missions">
+    <button id="choose" aria-expanded="false" aria-controls="sites" title="切换着陆场">@moon <b id="siteNo">01</b><span id="siteName">静海平原</span>@down</button>
+    <div id="sites" class="float" hidden><div class="hint">切换着陆场将重置飞行</div><div id="options"></div></div>
+  </div>
+  <nav><button id="pair" title="对照两次断推">@pair <span>一米之差</span></button><div class="vr"></div><button class="icon" id="audio" aria-label="开启声音" title="开启声音">@muted</button><button class="icon" id="guide" title="飞行手册（?）" aria-label="飞行手册">@book</button><button class="icon" id="fullscreen" title="全屏" aria-label="全屏">@full</button></nav>
+</header>
+<main id="scene" aria-label="月面着陆飞行区">
+  <canvas id="screen" aria-label="实时飞船、着陆区和预计轨迹"></canvas>
+  <div class="readings">
+    <section class="height"><div class="caption">@alt 离地高度</div><div class="number"><span id="alt">360.0</span><small>m</small></div></section>
+    <section><div class="caption">@v 垂直速度</div><div class="number"><span id="vs">18.00</span><small>m/s</small></div></section>
+    <section><div class="caption">@x 水平速度</div><div class="number"><span id="hs">12.80</span><small>m/s</small></div></section>
+  </div>
+  <aside>
+    <div class="dial"><svg id="gauge" viewBox="0 0 180 99" aria-hidden="true"><g id="ticks"></g>
+      <g fill="none" stroke="#68717c" stroke-width="1" stroke-dasharray="3,4"><path d="M1 85H179"/></g>
+      <g id="needle" fill="none" stroke="#ff8c4c" stroke-width="2.4" stroke-linecap="round"><path d="M35 85H72L82 91M145 85H108L98 91"/><circle cx="90" cy="85" r="3.3"/><path d="M90 17l-4-8h8z" fill="#ff8c4c" stroke="none"/></g>
+    </svg><div class="angle"><span>倾角</span><strong id="tilt">−14.0°</strong></div></div>
+    <div class="meter"><div><span>燃料</span><b id="fuel">100%</b></div><div class="bars"><i id="fuelBar"></i></div></div>
+    <div class="meter"><div><span>推力</span><b id="power">26%</b></div><div class="bars"><i id="powerBar"></i></div></div>
+  </aside>
+  <div id="alert" role="status" hidden></div>
+  <div id="hands" hidden><button data-key="left" aria-label="向左倾斜">@x <span>左倾</span></button><button data-key="burn">@v <span>点火</span></button><button data-key="right" aria-label="向右倾斜">@x <span>右倾</span></button></div>
+  <div id="result" class="float" hidden role="status">
+    <div class="eyebrow" id="resultSite"></div><h2 id="resultTitle"></h2><p id="resultDesc"></p><div id="summary"></div>
+    <div class="actions"><button id="resBack">@rewind 回退 5 秒</button><button class="primary" id="again">@back 再飞一次</button></div>
+  </div>
+</main>
+<footer>
+  <div class="strip"><div class="status"><i></i><span id="phase">准备就绪</span></div><time id="clock">T+ 00:00.0</time><div class="track"><input id="scrub" type="range" min="0" max="1" value="0" step="1" aria-label="拖动回看飞行，继续后从此处重飞" title="拖动回看，继续后从此处重飞" disabled><div id="cuts"></div></div><button id="rewind" title="回退 5 秒（Z）" disabled>@rewind <span>回退 5 秒</span></button></div>
+  <div class="console">
+    <div class="modes"><button id="auto" aria-label="自动驾驶" aria-pressed="true" title="自动驾驶（M）">@auto <span>自动<em>驾驶</em></span></button><button id="manual" aria-label="手动驾驶" aria-pressed="false" title="手动驾驶（M）">@joy <span>手动<em>驾驶</em></span></button></div>
+    <div class="transport"><button id="reset" title="重置飞行（R）" aria-label="重置飞行">@back</button><button class="primary" id="start">@play <span>开始下降</span><kbd>空格</kbd></button><button id="speed" aria-label="切换时间倍率" title="切换时间倍率">1×</button></div>
+    <button id="failure" title="主引擎断推 3 秒后自动恢复（F）">@bolt <span>断推 3 秒</span><kbd>F</kbd></button>
+  </div>
+</footer>
+</div>
+<dialog id="help" aria-labelledby="manualTitle" class="float">
+  <div class="dlgTitle"><h2 id="manualTitle">飞行手册</h2><button class="icon close" aria-label="关闭">@close</button></div>
+  <p>目标是让飞船落在信标之间的着陆台上。虚线按当前驾驶方式和按键预测航迹，着陆台箭头显示横向距离，红叉标记预计失败的落点。箭头指示运动方向。</p>
+  <h3>四项着陆条件 <span>均取绝对值</span></h3>
+  <div class="thresholds"><div>垂直速度<b>≤ 2 m/s</b></div><div>水平速度<b>≤ 1 m/s</b></div><div>倾角<b>≤ 6°</b></div><div>水平偏差<b>≤ 10 m</b></div></div>
+  <h3>操作</h3>
+  <dl><dt><kbd>空格</kbd></dt><dd>开始、暂停或继续。用倍率键切换 1× / 2× / 4×。</dd>
+  <dt><kbd>M</kbd></dt><dd>随时切换自动与手动。首次练习可选择「虹湾浅滩」。</dd>
+  <dt><kbd>←</kbd><kbd>↑</kbd><kbd>→</kbd></dt><dd>飞行中按住方向键或 A / W / D 即可接管。左右倾斜，向上点火；松开后回正、停止点火。触屏可用手动面板。</dd>
+  <dt><kbd>F</kbd></dt><dd>断推 3 秒，之后恢复引擎。准备时按下会带故障开始下降。</dd>
+  <dt><kbd>Z</kbd><kbd>R</kbd></dt><dd>回退 5 秒 / 重置。也可以拖动时间线，继续时改写后续飞行。橙色短线标记断推时刻。</dd></dl>
+  <p class="fine">这是二维游戏模型。重力设为 1.62 m/s²，耗油会改变推重比。飞船图标、视野和远景不按比例，碰撞按水平着陆面判定。「一米之差」按首次到达或低于设定高度的模拟帧触发断推。水平偏差超 680 m、高度超 900 m 或飞行达 150 秒，任务结束。</p>
+  <button class="primary wide close">返回座舱</button>
+</dialog>
+<dialog id="lab" aria-labelledby="labTitle" class="float">
+  <div class="dlgTitle"><h2 id="labTitle">一米之差</h2><button class="icon close" aria-label="关闭">@close</button></div>
+  <p>同一架飞船，两次下降，断推高度只差一米。两次引擎都停 3 秒。</p>
+  <div class="lanes">
+    <section class="lane"><canvas id="aView"></canvas><div class="laneInfo"><strong>A</strong><span id="aHeight"></span></div><div class="sub" id="aState"></div><div class="landing"><span>垂直 <b id="aV"></b></span><span>水平 <b id="aX"></b></span><small>m/s</small></div></section>
+    <section class="lane"><canvas id="bView"></canvas><div class="laneInfo"><strong>B</strong><span id="bHeight"></span></div><div class="sub" id="bState"></div><div class="landing"><span>垂直 <b id="bV"></b></span><span>水平 <b id="bX"></b></span><small>m/s</small></div></section>
+  </div>
+  <div class="labtime"><button id="labRun" class="icon" aria-label="播放或暂停">@pause</button><input type="range" id="labScrub" min="0" value="0" max="100" aria-label="对照实验时间线"><button id="labSpeed" title="切换播放倍率">1×</button></div>
+  <div class="labFoot"><div class="stepper"><button id="lower" title="降低一米">−</button><span id="abPair"></span><button id="higher" title="升高一米">+</button></div><span>着陆限速：垂直 <b>2</b> · 水平 <b>1 m/s</b></span><button id="defaults">重置实验</button></div>
+  <div class="rescue"><label for="boost">B 提前制动</label><input id="boost" type="range" value="0" min="0" max="20" step="1" title="调整 B 的提前满推时间，每格 0.05 秒"><output id="boostTime" for="boost">0.00 s</output></div>
+  <div class="labNote">在 110 m 处让 B 回正并全力点火，随后交回自动驾驶。拖动滑杆，观察同一时刻的变化。</div>
+  <div id="labText" role="status"></div>
+</dialog>
+<div hidden><img id="craft" alt="" src="__SHIP__"><img id="earth" alt="" src="__EARTH__"><img id="terrain" alt="" src="__TERRAIN__"><img id="stars" alt="" src="__STARS__"></div>
+<script>__ENGINE__</script>
+<script>__APP__</script>
+</body></html>

@@ -1,0 +1,165 @@
+#orbit.driving #tourDeck,#orbit.driving #tourRoot,#orbit.driving #tourEnter,#orbit.driving #instructions,#orbit.pure :is(#groundDeck,#groundHUD){display:none!important}
+#orbit.driving #destination{pointer-events:none}
+#orbit.driving #destination .ic:last-child{display:none}
+#groundHUD{position:absolute;inset:0;pointer-events:none;text-shadow:0 2px 6px #000;letter-spacing:0}
+#odometer,#groundRadar{position:absolute;top:6%;display:grid;gap:6px}
+#odometer{left:var(--side);color:#ebf7ff}
+#odometer small,#odometer span,#groundBearing{font:14px var(--mono),'Microsoft YaHei';color:#d0e0e9}
+#groundSpeed{font:500 32px var(--num)}
+#groundRadar{right:var(--side);text-align:center}
+#campMap{width:124px;height:124px;border-radius:50%;background:#08141e6e}
+#groundEvent{position:absolute;left:50%;top:7%;transform:translateX(-50%);padding:9px 16px;border-radius:6px;font-size:14px;color:#a7f4d6;background:#08141ece;white-space:nowrap}
+#driveSticks{position:absolute;left:var(--side);right:var(--side);bottom:5%;display:flex;justify-content:space-between}
+#driveSticks div,.gearRow,#groundDeck{display:flex;align-items:center;gap:8px}
+#driveSticks button{height:50px;width:52px;pointer-events:auto;touch-action:none;user-select:none;background:#0b1121b8;border:1px solid #ffffff50}
+#driveSticks [data-drive=left] .ic,#driveSticks [data-drive=forward] .ic{transform:rotate(180deg)}
+#driveSticks button.held,#driveSticks button:hover{background:#ffad6d;color:#101620}
+#groundDeck{justify-content:space-between;background:#09121c;padding:16px var(--side) max(16px,env(safe-area-inset-bottom));border-top:1px solid var(--line);letter-spacing:0}
+.gearRow button{padding:0 13px;height:42px;font-size:14px;letter-spacing:0;gap:5px}
+.gearRow button:not(.mainButton){background:#ffffff0b;border:1px solid #ffffff1a}
+.gearRow button[aria-pressed=true]{background:#213d44;color:#94f4d5;border-color:#81dbc56e}
+#toolsR{display:flex;padding:3px;border-radius:8px}
+#toolsR button{border:0;height:35px}
+#groundCount{font:13px var(--mono);color:#bbccdf}
+#groundDeck .ic{width:17px;height:17px}
+#groundDeck #returnOrbit{color:#b3e9ff}
+#deploy{color:#baf9d6}
+#orbit.cruising:not(.driving) #flightActions{display:flex;position:absolute;right:var(--side);top:calc(7% + clamp(80px,7.5vw,131.5px) + 39px);align-items:center;justify-content:center;width:clamp(160px,15vw,263px);background:#0c222ace;border:1px solid #99ffde61;font-size:14px;height:38px}
+#deploy .ic{width:18px}
+#launchRover{letter-spacing:0}
+#titleScreen .launchButtons{margin-top:4vh}
+#titleScreen .launchButtons button{height:clamp(38px,5.8vh,65px)}
+@media(max-width:980px){
+ .gearRow button{padding:0 8px;font-size:13px}
+ #roverCam span,#groundCount{display:none}
+ #groundDeck .gearRow{gap:5px}
+}
+#proximity{position:absolute;bottom:6%;left:50%;transform:translateX(-50%);font-size:14px;letter-spacing:0;color:#ddfdf3;text-shadow:0 1px 5px #000;background:#101a1dc9;border-bottom:1px solid #85e7be;padding:5px 11px;white-space:nowrap}
+#groundDeck #board.boarding{background:#8bf3cc;color:#0b2620;border-color:#c4ffe7;box-shadow:0 0 18px #67f9ce40}
+#groundDeck #removeDevice.inReach{color:#ffdaa4;border-color:#d99f61}
+@media(max-width:740px),(max-height:500px){#proximity{bottom:calc(5% + 55px);font-size:12px}}
+@media(max-height:420px){#proximity{bottom:calc(5% + 34px);font-size:11px}}
+#nearMotion [data-tour-key=faster] .ic{transform:rotate(-90deg)}
+#nearMotion [data-tour-key=slower] .ic{transform:rotate(90deg)}
+#orbit.nearMoon #tourDeck .tourLine{letter-spacing:0}
+#orbit.nearMoon #tourNote{bottom:26%}
+#orbit.nearMoon #throttleTour{display:flex;visibility:hidden;pointer-events:none}
+#orbit.nearMoon #tourDeck .tourKeys:after{display:none}
+#orbit.nearMoon #touchTour button{padding:0;min-width:0}
+@media(max-width:415px){
+ #orbit.nearMoon #touchTour button{width:37px;height:40px}
+ #orbit.nearMoon #touchTour div{gap:4px}
+ #orbit.nearMoon #flightActions button{height:30px}
+}
+@media(max-height:480px) and (min-width:541px){
+ #orbit.nearMoon #flightActions{right:calc(var(--side) + 125px);width:84px}
+ #orbit.nearMoon #tourCompass{width:112px}
+}
+@media(max-width:365px){
+ #orbit.cruising header #home strong{display:none}
+ #orbit.cruising header #home{width:30px;flex:0 0 30px}
+ #orbit.cruising header #destination{position:static;transform:none;margin-left:4px}
+ #orbit.cruising header{gap:5px}
+ #orbit.driving #driveSticks button{min-width:0;padding:0}
+}
+#campName{font-size:14px;font-weight:500;color:#a2f4d9}
+#groundDeck #board,#landHere,#landDrive{color:#9ff4d7;background:#123634;border:1px solid #477970}
+#groundDeck #board{min-width:118px}
+#groundDeck #board:disabled{opacity:.45}
+#groundDeck #board:hover,#landHere:hover,#landDrive:hover{background:#245350}
+#pilotRow{font:14px var(--mono),'Microsoft YaHei';color:#c6e9f8}
+#pilotRow .ic{color:#ffb17b}
+#landDrive{width:100%;height:36px;margin-top:8px;font-size:14px}
+#climbKeys button:first-child .ic{transform:rotate(180deg)}
+#orbit.airborne #driveSticks{justify-content:space-between}
+#orbit.driving #groundSpeed{font-size:26px}
+#orbit.driving #campLocation{font-size:12px}
+#orbit.driving #odometer{pointer-events:none}
+#orbit.driving #groundDeck,#orbit.driving #groundDeck button,#moonMap .actions button{letter-spacing:0}
+#groundDeck .gearRow{gap:6px}
+#groundDeck #returnOrbit{padding:0;width:42px}
+#groundDeck .gearRow button{border-radius:7px}
+@media(max-width:1060px){#groundCount{display:none}#groundDeck .gearRow button{padding-inline:8px}}
+@media(max-width:890px){#groundDeck{flex-wrap:wrap;justify-content:center;padding-block:8px}#groundDeck .gearRow{gap:4px}#groundDeck #board{min-width:102px}}
+@media(max-width:760px){
+ #orbit.driving #groundSpeed{font-size:18px}#orbit.driving #campLocation{font-size:10px}#campName{font-size:12px}
+ #groundDeck #board{font-size:12px;min-width:0}
+ #groundDeck .gearRow button{padding-inline:7px}
+ #groundDeck #returnOrbit{width:36px}
+ #moonMap .actions:has(#landHere){display:grid;grid-template-columns:1fr 1fr}
+ #landHere{grid-row:2;grid-column:1/-1}
+ #groundEvent{top:34%;font-size:11px}
+ #driveSticks div{gap:4px}
+ #orbit.airborne #driveSticks button{width:40px}
+}
+@media(max-width:380px){#orbit.airborne #driveSticks button{width:34px}#groundDeck #board .ic{display:none}#groundDeck .gearRow{gap:3px}}
+@media(max-height:571px) and (min-width:541px){
+ #groundDeck .gearRow button{min-width:26px;padding:0 5px}
+ #groundDeck #board{min-width:0}#groundDeck #board .ic,#roverCam span{display:none}
+ #groundDeck #returnOrbit{width:30px}
+ #groundDeck{padding:4px;justify-content:space-between;gap:4px}
+ #driveSticks{bottom:4%}#driveSticks button{height:34px}
+ #groundEvent{top:6%}
+}
+@media(max-height:571px) and (max-width:690px){#groundDeck #groundClean{display:none}#groundDeck .gearRow button{font-size:11px}#groundDeck .gearRow{gap:2px}}
+#campGroup{margin:14px 0}
+#campList{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+#campList button{background:#193238;color:#abebd5;font-size:12px;min-height:32px;white-space:normal;height:auto;padding:7px 12px}
+#orbit.driving #destination:disabled{opacity:1}
+#titleScreen .launchButtons button{letter-spacing:0}
+@media(max-width:760px){
+ #orbit.cruising:not(.driving) #flightActions{width:23vw;right:4vw;top:calc(5% + 11.5vw + 28px);gap:4px;padding:0 3px;font-size:12px;height:34px}
+ #deploy .ic{display:none}
+ #groundDeck{flex-direction:column;gap:9px;padding:10px 3vw max(10px,env(safe-area-inset-bottom))}
+ #groundDeck .gearRow{width:100%;justify-content:center}
+ #groundDeck .gearRow button{font-size:13px;padding:0 9px;min-width:40px}
+ #toolsR{padding:3px}
+ #groundSpeed{font-size:22px}
+ #odometer small,#odometer span,#groundBearing{font-size:11px}
+ #campMap{width:80px;height:80px}
+ #groundEvent{top:26%;font-size:12px}
+ #driveSticks button{width:43px;height:44px}
+ #titleScreen .launchButtons{gap:1px;margin-top:2vh}
+ #titleScreen .launchButtons button{height:clamp(32px,5.1vh,51px)}
+}
+@media(max-width:390px){
+ #groundDeck .gearRow button{padding:0 6px;font-size:12px}
+ #groundDeck #toolsR button{padding:0 5px}
+}
+@media(max-height:571px) and (min-width:541px){
+ #orbit.cruising:not(.driving) #flightActions{width:104px;top:5%;right:calc(var(--side) + 128px);font-size:12px;height:32px;padding:0 5px}
+ #deploy .ic{display:none}
+ #groundDeck{flex-direction:row;padding:5px 10px}
+ #groundDeck .gearRow{width:auto;gap:4px}
+ #groundDeck .gearRow button{height:34px;min-width:26px;font-size:12px;padding:0 5px}
+ #groundDeck #toolsR button{height:28px}
+ #addDevice .ic,#removeDevice .ic,#returnOrbit .ic{display:none}
+ #campMap{height:70px;width:70px}
+ #groundEvent{top:7%}
+ #driveSticks button{height:33px;width:40px}
+ #titleScreen .launchButtons{margin-top:2vh;gap:1px}
+ #titleScreen .launchButtons button{height:9vh;font-size:13px}
+}
+@media(max-height:600px) and (max-width:540px){
+ #groundEvent{top:32%}
+ #titleScreen .launchButtons button{height:5.2vh}
+}
+#orbit.cruising:not(.driving) #flightActions{display:flex;pointer-events:none;flex-direction:column;align-items:stretch;gap:6px;height:auto;padding:0;border:0;background:none}
+#flightActions button{width:100%;height:35px;letter-spacing:0;gap:6px;font-size:13px;padding:0 6px;background:#0b1f2de6;border:1px solid #91e5d25e;border-radius:7px;color:#b9f4e0}
+#flightActions #resumeOrbit{color:#ffe3c1;border-color:#ffc08969}
+#flightActions button:hover{background:#244452}
+#flightActions .ic{width:16px;height:16px}
+#orbit.nearMoon #throttleTour,#orbit.nearMoon #nextSight{display:none}
+#orbit.nearMoon #tourDeck .travel{grid-column:2}
+#orbit.nearMoon #tourDeck .tourKeys:after{content:'';display:block}
+#orbit.nearMoon #tourRead,#orbit.nearMoon #tourCompass{letter-spacing:0}
+#orbit.nearMoon #discovery{display:none}
+@media(max-width:760px){
+ #flightActions button{font-size:12px;padding:0 2px;height:32px}
+ #flightActions .ic{display:none}
+ #orbit.nearMoon #tourDeck .tourKeys:after{display:none}
+}
+@media(max-height:570px) and (min-width:541px){
+ #flightActions button{height:28px;font-size:11px}
+ #flightActions .ic{display:none}
+}

@@ -1,0 +1,14 @@
+'use strict';
+const path=require('node:path'),fs=require('node:fs'),{execFileSync}=require('node:child_process');
+const cwd=path.resolve(__dirname,'..');
+const run=(tool,...args)=>execFileSync(tool,args,{cwd,stdio:'inherit'});
+if(process.argv.includes('--vendor'))run(process.execPath,'orbit/vendor-build.cjs',process.argv.at(-1));
+run(process.execPath,'checks/orbit.cjs');
+run(process.execPath,'checks/rescue-audit.cjs');
+run(process.execPath,'checks/stages.cjs');
+run(process.execPath,'checks/challenges.cjs');
+run(process.execPath,'checks/navigation.cjs');
+run(process.execPath,'checks/sectors.cjs');
+if(fs.existsSync(path.join(__dirname,'geometry.cjs')))run(process.execPath,'checks/geometry.cjs');
+run(process.execPath,'checks/verify.cjs');
+run(process.platform==='win32'?'python':'python3','build.py');

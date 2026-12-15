@@ -1,0 +1,52 @@
+{
+  "units": "m,s",
+  "hz": 120,
+  "policy": "single pulse immediately after the last outage",
+  "scenes": [
+    {
+      "site": 0,
+      "name": "曙光基地",
+      "valid": 132,
+      "baseline": 75,
+      "failed": 57,
+      "recovered": 11,
+      "tooLate": 34,
+      "noSolution": 12,
+      "candidates": 15920,
+      "marks": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLRRRRRRRRRRRNNNNNNNNNNNNTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTLLLLLL"
+    },
+    {
+      "site": 1,
+      "name": "环壁隘口",
+      "valid": 186,
+      "baseline": 110,
+      "failed": 76,
+      "recovered": 3,
+      "tooLate": 33,
+      "noSolution": 40,
+      "candidates": 39520,
+      "marks": "LLLLLLLLLNNNNNNNNNNNNNNNNNNNNNNNNNTNLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLRRLRNNNNNNNNNNNNNNTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTLLLLLL"
+    },
+    {
+      "site": 2,
+      "name": "永夜前哨",
+      "valid": 119,
+      "baseline": 42,
+      "failed": 77,
+      "recovered": 13,
+      "tooLate": 39,
+      "noSolution": 25,
+      "candidates": 30816,
+      "marks": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLNNNNNNNLRLLLLLL------------TTNNNNNNRRRRRRRRRRRRNNNNNNNNNNNNTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTLLLLLL"
+    }
+  ],
+  "total": {
+    "valid": 437,
+    "baseline": 227,
+    "failed": 210,
+    "recovered": 27,
+    "tooLate": 106,
+    "noSolution": 77,
+    "candidates": 86256
+  }
+}

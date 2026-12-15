@@ -1,0 +1,1152 @@
+[
+  {
+    "site": 0,
+    "trigger": 2070,
+    "begin": 2430,
+    "cmd": 276,
+    "ticks": 42,
+    "candidates": 112,
+    "record": {
+      "format": "moonfall.orbit/2.0",
+      "site": 0,
+      "ticks": 3478,
+      "segments": [
+        [
+          0,
+          2070
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          0,
+          359
+        ],
+        [
+          276,
+          42
+        ],
+        [
+          0,
+          1006
+        ]
+      ]
+    }
+  },
+  {
+    "site": 0,
+    "trigger": 2100,
+    "begin": 2460,
+    "cmd": 278,
+    "ticks": 54,
+    "candidates": 144,
+    "record": {
+      "format": "moonfall.orbit/2.0",
+      "site": 0,
+      "ticks": 3408,
+      "segments": [
+        [
+          0,
+          2100
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          0,
+          359
+        ],
+        [
+          278,
+          54
+        ],
+        [
+          0,
+          894
+        ]
+      ]
+    }
+  },
+  {
+    "site": 0,
+    "trigger": 2130,
+    "begin": 2490,
+    "cmd": 276,
+    "ticks": 60,
+    "candidates": 160,
+    "record": {
+      "format": "moonfall.orbit/2.0",
+      "site": 0,
+      "ticks": 3360,
+      "segments": [
+        [
+          0,
+          2130
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          0,
+          359
+        ],
+        [
+          276,
+          60
+        ],
+        [
+          0,
+          810
+        ]
+      ]
+    }
+  },
+  {
+    "site": 0,
+    "trigger": 2160,
+    "begin": 2520,
+    "cmd": 276,
+    "ticks": 108,
+    "candidates": 288,
+    "record": {
+      "format": "moonfall.orbit/2.0",
+      "site": 0,
+      "ticks": 5070,
+      "segments": [
+        [
+          0,
+          2160
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          0,
+          359
+        ],
+        [
+          276,
+          108
+        ],
+        [
+          0,
+          2442
+        ]
+      ]
+    }
+  },
+  {
+    "site": 0,
+    "trigger": 2190,
+    "begin": 2550,
+    "cmd": 276,
+    "ticks": 114,
+    "candidates": 304,
+    "record": {
+      "format": "moonfall.orbit/2.0",
+      "site": 0,
+      "ticks": 5227,
+      "segments": [
+        [
+          0,
+          2190
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          0,
+          359
+        ],
+        [
+          276,
+          114
+        ],
+        [
+          0,
+          2563
+        ]
+      ]
+    }
+  },
+  {
+    "site": 0,
+    "trigger": 2220,
+    "begin": 2580,
+    "cmd": 276,
+    "ticks": 150,
+    "candidates": 400,
+    "record": {
+      "format": "moonfall.orbit/2.0",
+      "site": 0,
+      "ticks": 5799,
+      "segments": [
+        [
+          0,
+          2220
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          0,
+          359
+        ],
+        [
+          276,
+          150
+        ],
+        [
+          0,
+          3069
+        ]
+      ]
+    }
+  },
+  {
+    "site": 0,
+    "trigger": 2250,
+    "begin": 2610,
+    "cmd": 276,
+    "ticks": 198,
+    "candidates": 528,
+    "record": {
+      "format": "moonfall.orbit/2.0",
+      "site": 0,
+      "ticks": 6390,
+      "segments": [
+        [
+          0,
+          2250
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          0,
+          359
+        ],
+        [
+          276,
+          198
+        ],
+        [
+          0,
+          3582
+        ]
+      ]
+    }
+  },
+  {
+    "site": 0,
+    "trigger": 2280,
+    "begin": 2640,
+    "cmd": 272,
+    "ticks": 216,
+    "candidates": 576,
+    "record": {
+      "format": "moonfall.orbit/2.0",
+      "site": 0,
+      "ticks": 5218,
+      "segments": [
+        [
+          0,
+          2280
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          0,
+          359
+        ],
+        [
+          272,
+          216
+        ],
+        [
+          0,
+          2362
+        ]
+      ]
+    }
+  },
+  {
+    "site": 0,
+    "trigger": 2310,
+    "begin": 2670,
+    "cmd": 272,
+    "ticks": 222,
+    "candidates": 592,
+    "record": {
+      "format": "moonfall.orbit/2.0",
+      "site": 0,
+      "ticks": 5292,
+      "segments": [
+        [
+          0,
+          2310
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          0,
+          359
+        ],
+        [
+          272,
+          222
+        ],
+        [
+          0,
+          2400
+        ]
+      ]
+    }
+  },
+  {
+    "site": 0,
+    "trigger": 2340,
+    "begin": 2700,
+    "cmd": 272,
+    "ticks": 234,
+    "candidates": 624,
+    "record": {
+      "format": "moonfall.orbit/2.0",
+      "site": 0,
+      "ticks": 5430,
+      "segments": [
+        [
+          0,
+          2340
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          0,
+          359
+        ],
+        [
+          272,
+          234
+        ],
+        [
+          0,
+          2496
+        ]
+      ]
+    }
+  },
+  {
+    "site": 0,
+    "trigger": 2370,
+    "begin": 2730,
+    "cmd": 272,
+    "ticks": 252,
+    "candidates": 672,
+    "record": {
+      "format": "moonfall.orbit/2.0",
+      "site": 0,
+      "ticks": 5601,
+      "segments": [
+        [
+          0,
+          2370
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          0,
+          359
+        ],
+        [
+          272,
+          252
+        ],
+        [
+          0,
+          2619
+        ]
+      ]
+    }
+  },
+  {
+    "site": 1,
+    "trigger": 270,
+    "begin": 630,
+    "cmd": 272,
+    "first": 60,
+    "second": 144,
+    "ticks": 540,
+    "candidates": 94,
+    "record": {
+      "format": "moonfall.orbit/2.0",
+      "site": 1,
+      "ticks": 8352,
+      "segments": [
+        [
+          0,
+          270
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          0,
+          359
+        ],
+        [
+          272,
+          60
+        ],
+        [
+          144,
+          480
+        ],
+        [
+          0,
+          7182
+        ]
+      ]
+    }
+  },
+  {
+    "site": 1,
+    "trigger": 300,
+    "begin": 660,
+    "cmd": 280,
+    "first": 60,
+    "second": 282,
+    "ticks": 600,
+    "candidates": 214,
+    "record": {
+      "format": "moonfall.orbit/2.0",
+      "site": 1,
+      "ticks": 8163,
+      "segments": [
+        [
+          0,
+          300
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          0,
+          359
+        ],
+        [
+          280,
+          60
+        ],
+        [
+          282,
+          540
+        ],
+        [
+          0,
+          6903
+        ]
+      ]
+    }
+  },
+  {
+    "site": 1,
+    "trigger": 330,
+    "begin": 690,
+    "cmd": 282,
+    "first": 60,
+    "second": 280,
+    "ticks": 660,
+    "candidates": 377,
+    "record": {
+      "format": "moonfall.orbit/2.0",
+      "site": 1,
+      "ticks": 8128,
+      "segments": [
+        [
+          0,
+          330
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          0,
+          359
+        ],
+        [
+          282,
+          60
+        ],
+        [
+          280,
+          600
+        ],
+        [
+          0,
+          6778
+        ]
+      ]
+    }
+  },
+  {
+    "site": 1,
+    "trigger": 360,
+    "begin": 720,
+    "cmd": 282,
+    "first": 120,
+    "second": 280,
+    "ticks": 660,
+    "candidates": 1996,
+    "record": {
+      "format": "moonfall.orbit/2.0",
+      "site": 1,
+      "ticks": 8094,
+      "segments": [
+        [
+          0,
+          360
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          0,
+          359
+        ],
+        [
+          282,
+          120
+        ],
+        [
+          280,
+          540
+        ],
+        [
+          0,
+          6714
+        ]
+      ]
+    }
+  },
+  {
+    "site": 1,
+    "trigger": 390,
+    "begin": 750,
+    "cmd": 280,
+    "first": 240,
+    "second": 282,
+    "ticks": 660,
+    "candidates": 3453,
+    "record": {
+      "format": "moonfall.orbit/2.0",
+      "site": 1,
+      "ticks": 8166,
+      "segments": [
+        [
+          0,
+          390
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          0,
+          359
+        ],
+        [
+          280,
+          240
+        ],
+        [
+          282,
+          420
+        ],
+        [
+          0,
+          6756
+        ]
+      ]
+    }
+  },
+  {
+    "site": 1,
+    "trigger": 3900,
+    "begin": 4260,
+    "cmd": 276,
+    "ticks": 180,
+    "candidates": 480,
+    "record": {
+      "format": "moonfall.orbit/2.0",
+      "site": 1,
+      "ticks": 6614,
+      "segments": [
+        [
+          0,
+          3900
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          0,
+          359
+        ],
+        [
+          276,
+          180
+        ],
+        [
+          0,
+          2174
+        ]
+      ]
+    }
+  },
+  {
+    "site": 1,
+    "trigger": 3930,
+    "begin": 4290,
+    "cmd": 273,
+    "ticks": 66,
+    "candidates": 176,
+    "record": {
+      "format": "moonfall.orbit/2.0",
+      "site": 1,
+      "ticks": 4662,
+      "segments": [
+        [
+          0,
+          3930
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          0,
+          359
+        ],
+        [
+          273,
+          66
+        ],
+        [
+          0,
+          306
+        ]
+      ]
+    }
+  },
+  {
+    "site": 1,
+    "trigger": 3990,
+    "begin": 4350,
+    "cmd": 128,
+    "ticks": 174,
+    "candidates": 464,
+    "record": {
+      "format": "moonfall.orbit/2.0",
+      "site": 1,
+      "ticks": 4634,
+      "segments": [
+        [
+          0,
+          3990
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          0,
+          359
+        ],
+        [
+          128,
+          174
+        ],
+        [
+          0,
+          110
+        ]
+      ]
+    }
+  },
+  {
+    "site": 2,
+    "trigger": 1110,
+    "begin": 1680,
+    "cmd": 278,
+    "ticks": 102,
+    "candidates": 272,
+    "record": {
+      "format": "moonfall.orbit/2.0",
+      "site": 2,
+      "ticks": 4590,
+      "segments": [
+        [
+          0,
+          1110
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          0,
+          569
+        ],
+        [
+          278,
+          102
+        ],
+        [
+          0,
+          2808
+        ]
+      ]
+    }
+  },
+  {
+    "site": 2,
+    "trigger": 1920,
+    "begin": 2280,
+    "cmd": 272,
+    "ticks": 252,
+    "candidates": 672,
+    "record": {
+      "format": "moonfall.orbit/2.0",
+      "site": 2,
+      "ticks": 5734,
+      "segments": [
+        [
+          0,
+          1920
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          0,
+          359
+        ],
+        [
+          272,
+          252
+        ],
+        [
+          0,
+          3202
+        ]
+      ]
+    }
+  },
+  {
+    "site": 2,
+    "trigger": 1950,
+    "begin": 2310,
+    "cmd": 272,
+    "ticks": 216,
+    "candidates": 576,
+    "record": {
+      "format": "moonfall.orbit/2.0",
+      "site": 2,
+      "ticks": 5392,
+      "segments": [
+        [
+          0,
+          1950
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          0,
+          359
+        ],
+        [
+          272,
+          216
+        ],
+        [
+          0,
+          2866
+        ]
+      ]
+    }
+  },
+  {
+    "site": 2,
+    "trigger": 1980,
+    "begin": 2340,
+    "cmd": 272,
+    "ticks": 204,
+    "candidates": 544,
+    "record": {
+      "format": "moonfall.orbit/2.0",
+      "site": 2,
+      "ticks": 5294,
+      "segments": [
+        [
+          0,
+          1980
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          0,
+          359
+        ],
+        [
+          272,
+          204
+        ],
+        [
+          0,
+          2750
+        ]
+      ]
+    }
+  },
+  {
+    "site": 2,
+    "trigger": 2010,
+    "begin": 2370,
+    "cmd": 272,
+    "ticks": 198,
+    "candidates": 528,
+    "record": {
+      "format": "moonfall.orbit/2.0",
+      "site": 2,
+      "ticks": 5256,
+      "segments": [
+        [
+          0,
+          2010
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          0,
+          359
+        ],
+        [
+          272,
+          198
+        ],
+        [
+          0,
+          2688
+        ]
+      ]
+    }
+  },
+  {
+    "site": 2,
+    "trigger": 2040,
+    "begin": 2400,
+    "cmd": 272,
+    "ticks": 192,
+    "candidates": 512,
+    "record": {
+      "format": "moonfall.orbit/2.0",
+      "site": 2,
+      "ticks": 5210,
+      "segments": [
+        [
+          0,
+          2040
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          0,
+          359
+        ],
+        [
+          272,
+          192
+        ],
+        [
+          0,
+          2618
+        ]
+      ]
+    }
+  },
+  {
+    "site": 2,
+    "trigger": 2070,
+    "begin": 2430,
+    "cmd": 272,
+    "ticks": 192,
+    "candidates": 512,
+    "record": {
+      "format": "moonfall.orbit/2.0",
+      "site": 2,
+      "ticks": 5221,
+      "segments": [
+        [
+          0,
+          2070
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          0,
+          359
+        ],
+        [
+          272,
+          192
+        ],
+        [
+          0,
+          2599
+        ]
+      ]
+    }
+  },
+  {
+    "site": 2,
+    "trigger": 2100,
+    "begin": 2460,
+    "cmd": 272,
+    "ticks": 192,
+    "candidates": 512,
+    "record": {
+      "format": "moonfall.orbit/2.0",
+      "site": 2,
+      "ticks": 5226,
+      "segments": [
+        [
+          0,
+          2100
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          0,
+          359
+        ],
+        [
+          272,
+          192
+        ],
+        [
+          0,
+          2574
+        ]
+      ]
+    }
+  },
+  {
+    "site": 2,
+    "trigger": 2130,
+    "begin": 2490,
+    "cmd": 272,
+    "ticks": 192,
+    "candidates": 512,
+    "record": {
+      "format": "moonfall.orbit/2.0",
+      "site": 2,
+      "ticks": 5231,
+      "segments": [
+        [
+          0,
+          2130
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          0,
+          359
+        ],
+        [
+          272,
+          192
+        ],
+        [
+          0,
+          2549
+        ]
+      ]
+    }
+  },
+  {
+    "site": 2,
+    "trigger": 2160,
+    "begin": 2520,
+    "cmd": 272,
+    "ticks": 192,
+    "candidates": 512,
+    "record": {
+      "format": "moonfall.orbit/2.0",
+      "site": 2,
+      "ticks": 5236,
+      "segments": [
+        [
+          0,
+          2160
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          0,
+          359
+        ],
+        [
+          272,
+          192
+        ],
+        [
+          0,
+          2524
+        ]
+      ]
+    }
+  },
+  {
+    "site": 2,
+    "trigger": 2190,
+    "begin": 2550,
+    "cmd": 272,
+    "ticks": 198,
+    "candidates": 528,
+    "record": {
+      "format": "moonfall.orbit/2.0",
+      "site": 2,
+      "ticks": 5302,
+      "segments": [
+        [
+          0,
+          2190
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          0,
+          359
+        ],
+        [
+          272,
+          198
+        ],
+        [
+          0,
+          2554
+        ]
+      ]
+    }
+  },
+  {
+    "site": 2,
+    "trigger": 2220,
+    "begin": 2580,
+    "cmd": 272,
+    "ticks": 210,
+    "candidates": 560,
+    "record": {
+      "format": "moonfall.orbit/2.0",
+      "site": 2,
+      "ticks": 5425,
+      "segments": [
+        [
+          0,
+          2220
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          0,
+          359
+        ],
+        [
+          272,
+          210
+        ],
+        [
+          0,
+          2635
+        ]
+      ]
+    }
+  },
+  {
+    "site": 2,
+    "trigger": 2250,
+    "begin": 2610,
+    "cmd": 272,
+    "ticks": 216,
+    "candidates": 576,
+    "record": {
+      "format": "moonfall.orbit/2.0",
+      "site": 2,
+      "ticks": 5499,
+      "segments": [
+        [
+          0,
+          2250
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          0,
+          359
+        ],
+        [
+          272,
+          216
+        ],
+        [
+          0,
+          2673
+        ]
+      ]
+    }
+  }
+]

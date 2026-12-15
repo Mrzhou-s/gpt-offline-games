@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="896" viewBox="0 0 480 448">
+<defs>
+ <linearGradient id="silver"><stop stop-color="#fff"/><stop offset=".14" stop-color="#fbf9f2"/><stop offset=".42" stop-color="#b6bdc2"/><stop offset=".58" stop-color="#909ba6"/><stop offset=".74" stop-color="#414b59"/><stop offset=".9" stop-color="#283244"/><stop offset="1" stop-color="#62707e"/></linearGradient>
+ <linearGradient id="case" x2=".94" y2=".36"><stop stop-color="#fffffd"/><stop offset=".58" stop-color="#e9ecec"/><stop offset=".82" stop-color="#b1bec9"/><stop offset="1" stop-color="#7a879a"/></linearGradient>
+ <linearGradient id="bar" x2=".4" y2="1"><stop stop-color="#fff"/><stop offset=".35" stop-color="#aab8ca"/><stop offset=".6" stop-color="#354052"/><stop offset="1" stop-color="#141a26"/></linearGradient>
+ <linearGradient id="foil" x2=".81" y2=".28"><stop stop-color="#ffef94"/><stop offset=".14" stop-color="#efa938"/><stop offset=".34" stop-color="#ac5006"/><stop offset=".43" stop-color="#ffd66b"/><stop offset=".68" stop-color="#dc8610"/><stop offset=".88" stop-color="#773100"/><stop offset="1" stop-color="#351c13"/></linearGradient>
+ <linearGradient id="glass" x2=".15" y2="1"><stop stop-color="#070c14"/><stop offset=".7" stop-color="#14283d"/><stop offset=".98" stop-color="#5982a0"/></linearGradient>
+ <linearGradient id="dark"><stop stop-color="#19202b"/><stop offset=".22" stop-color="#545962"/><stop offset=".28" stop-color="#242634"/><stop offset=".65" stop-color="#050a11"/><stop offset="1" stop-color="#29303c"/></linearGradient>
+ <pattern id="rib" width="7" height="6" patternUnits="userSpaceOnUse"><path d="M0 2H7" fill="none" stroke="#171c25" stroke-width="2"/></pattern>
+ <pattern id="foiltex" width="140" height="90" patternUnits="userSpaceOnUse">__FOIL__</pattern>
+ <path id="base" d="M108 239L148 218H321L371 239L375 292L354 308L308 318H164L104 292Z"/>
+ <g id="foot"><path d="M-30 0L-23-8L-5-13H6L23-7L31 1L24 6H-21Z" fill="url(#foil)" stroke="#141312" stroke-width="2"/><path d="M-31 0L-21 7H24L32 1Z" fill="#292c32"/><path d="M-29 0H28M-4-13V-32" stroke="#fdc570" stroke-width="3"/><ellipse rx="7" ry="5" cy="-11" fill="url(#silver)"/></g>
+ <g id="leg" stroke-linejoin="round">
+   <path d="M47 412L157 284M50 403L222 293M64 350L173 301M62 357L175 280" stroke="#12151b" stroke-width="10"/>
+   <path d="M47 412L157 284M50 403L222 293M64 350L173 301M62 357L175 280" stroke="#9ea4a8" stroke-width="5"/>
+   <path d="M48 413L156 281M50 401L222 291M64 349L173 300" stroke="#fffcee" stroke-width="2"/>
+   <path d="M111 246L45 422" stroke="#181816" stroke-width="22"/><path d="M109 244L44 425" stroke="#cfc6ad" stroke-width="13"/>
+   <path d="M114 251L54 410" stroke="#5a574d" stroke-width="6"/><path d="M105 248L41 421" stroke="#fffada" stroke-width="4"/>
+   <path d="M97 247L119 254L82 355L61 348Z" fill="url(#foil)" stroke="#3e2a1d" stroke-width="2"/><path d="M97 247L119 254L82 355L61 348Z" fill="url(#foiltex)"/>
+   <path d="M93 257L118 267M84 280L109 289M61 341L85 350M49 375L72 383" stroke="#161b27" stroke-width="9"/><path d="M91 254L114 263M60 338L83 346M48 373L68 380" stroke="#eee" stroke-width="3"/>
+   <circle cx="109" cy="251" r="11" fill="url(#silver)"/><circle cx="108" cy="250" r="6" fill="#262a31"/>
+   <use xlink:href="#foot" x="43" y="433"/>
+ </g>
+ <g id="pod">
+   <path d="M129 130L97 147L90 202L113 217L150 211L159 145Z" fill="url(#silver)" stroke="#29313b" stroke-width="3"/>
+   <path d="M93 162L116 164L112 196L89 193Z" fill="url(#rib)"/>
+   <path d="M117 162H82V173H114M76 151H87V182H76Z" fill="url(#bar)"/>
+   <path d="M74 151L68 134L89 135L86 151M74 182L69 198H92L86 182M80 161L60 155V178L80 173Z" fill="url(#dark)" stroke="#a6a7a7" stroke-width="2"/>
+   <rect x="70" y="156" width="18" height="18" fill="url(#foil)"/><path d="M113 151V210M94 201L119 204" stroke="#d6d8db" stroke-width="3"/>
+ </g>
+</defs>
+<!-- Rear chassis, shadowed far legs and engine bell -->
+<path d="M180 276L151 375L211 315M300 276L329 375L269 315" stroke="#111821" stroke-width="12" fill="none"/>
+<path d="M180 276L150 377L211 315M300 276L330 377L269 315" stroke="#707785" stroke-width="6" fill="none"/>
+<g opacity=".77"><use xlink:href="#foot" x="149" y="385"/><use xlink:href="#foot" x="331" y="385"/></g>
+<path d="M163 295L178 328H302L318 295M216 316L202 352Q240 364 278 352L264 316Z" fill="url(#dark)" stroke="#34313a" stroke-width="3"/>
+<path d="M215 317L203 351H277L265 317Z" fill="url(#rib)"/><path d="M200 352Q240 363 280 352" stroke="#c5ac8e" stroke-width="4" fill="none"/>
+<!-- Antennae and offset parabolic dish -->
+<g fill="none" stroke="#d7e1e6"><path d="M316 122V22M318 75L338 101M357 118V56" stroke-width="3"/><path d="M337 128L345 95V42M284 91V10" stroke-width="2"/></g>
+<path d="M312 67H321V94H312M278 73H288V85H278" fill="url(#silver)"/>
+<path d="M182 103L136 63M154 98L143 62M132 52L105 24M104 28L91 76M104 28L157 27" fill="none" stroke="#9fa6ac" stroke-width="4"/>
+<path d="M89 79Q161 101 158 23Z" fill="url(#bar)"/><ellipse cx="123" cy="50" rx="46" ry="13" transform="rotate(-39 123 50)" fill="url(#case)" stroke="#f8fcff" stroke-width="2"/>
+<path d="M123 51L101 22" stroke="#6c7989" stroke-width="4"/><circle cx="101" cy="22" r="7" fill="url(#foil)"/>
+<path d="M179 85V67H201V58H272V68H292V87Z" fill="url(#silver)"/><path d="M190 67H289M200 58H274" stroke="#f9f7e8" stroke-width="3"/>
+<path d="M170 102L142 87L122 113V188L157 225H334L369 176L356 109L308 81Z" fill="url(#dark)" stroke="#1e242a" stroke-width="3"/>
+<use xlink:href="#pod"/><use xlink:href="#pod" transform="translate(480 0) scale(-1 1)"/>
+<!-- Pressurised white cabin -->
+<path d="M125 121L172 80L293 79L352 119L356 186L324 218L162 220L121 181Z" fill="url(#case)" stroke="#252e37" stroke-width="3"/>
+<path d="M125 121L171 80L293 80L317 94L168 101Z" fill="#fefff9"/><path d="M298 93L350 119L356 189L326 221L297 202L320 163Z" fill="#455061"/>
+<path d="M310 131L344 140L352 176L322 164Z" fill="#111a2b"/><path d="M323 165L351 177L326 214L304 196Z" fill="#202634"/>
+<path d="M129 122L160 103L147 165L122 180Z" fill="url(#silver)"/><path d="M122 174L143 158L150 174L132 192Z" fill="#ed6c20"/>
+<path d="M149 169L169 100L228 96L224 147L203 171Z M241 96L294 96L318 165L266 161L246 141Z" fill="#303b47" stroke="#a4b2c5" stroke-width="4" stroke-linejoin="round"/>
+<path d="M161 159L176 109L219 105L215 141L199 159Z M251 105H289L305 155L267 151L254 137Z" fill="url(#glass)" stroke="#0c1016" stroke-width="6"/>
+<path d="M168 143L177 111L208 108M258 110L281 110" stroke="#b5e2fc" stroke-width="3" fill="none"/>
+<path d="M148 174L203 174L229 149H240L264 168L309 171L292 216H170Z" fill="url(#case)" stroke="#748493" stroke-width="2"/>
+<path d="M150 179L167 201H297L304 188H271L264 183Z" fill="#ee621b"/><path d="M151 177L205 177M169 206L300 207" stroke="#fff5e5" stroke-width="3"/>
+<rect x="211" y="162" width="50" height="53" rx="9" fill="url(#silver)" stroke="#738394" stroke-width="3"/><circle cx="235" cy="186" r="14" fill="#26313e" stroke="#e9eeed" stroke-width="4"/><circle cx="235" cy="186" r="7" fill="url(#glass)"/>
+<path d="M178 81V96M260 80L270 95M159 117L129 133M319 110L349 129M157 220H327" stroke="#4f5762" stroke-width="2"/>
+<path d="M134 211L356 211L371 233L324 246L123 240Z" fill="url(#dark)"/><path d="M137 216H331M124 230H367" stroke="#8894a2" stroke-width="4"/>
+<!-- Foil blanket and landing gear -->
+<use xlink:href="#base" fill="url(#foil)" stroke="#130e08" stroke-width="4"/><use xlink:href="#base" fill="url(#foiltex)"/>
+<path d="M309 233L371 239L375 292L354 308L308 318Z" fill="#0b0b10" opacity=".41"/>
+<path d="M173 320L159 235M308 319L313 232M111 243L320 238L374 249M118 297L172 310H308L365 301" fill="none" stroke="#401c05" stroke-width="7"/>
+<path d="M169 320L156 236M311 312L316 239M112 240L317 235L371 244M118 294L172 307H308" fill="none" stroke="#ffe1a1" stroke-width="2.7"/>
+<path d="M198 235L204 312H270L276 235Z" fill="#131820" stroke="#c8a262" stroke-width="4"/><rect x="210" y="246" width="52" height="55" rx="2" fill="url(#case)"/>
+<path d="M223 257H230L233 260V277L230 280H223L220 277V260ZM239 257H253L244 281" fill="none" stroke="#131923" stroke-width="4"/><path d="M219 289H252" stroke="#f46324" stroke-width="5"/>
+<use xlink:href="#leg"/><use xlink:href="#leg" transform="translate(480 0) scale(-1 1)"/>
+<path d="M358 213V230L371 237L377 247H401V227L382 221V213Z" fill="url(#dark)"/>
+<path d="M90 208H117V238H84V222Z" fill="url(#silver)"/><rect x="83" y="204" width="24" height="10" rx="4" fill="#ff713d"/>
+<path d="M129 246L167 314M348 249L314 311" stroke="#181d20" stroke-width="7"/><path d="M128 246L165 314M346 249L312 311" stroke="#d1d6d7" stroke-width="3"/>
+<circle cx="316" cy="22" r="4" fill="#ff865f"/><circle cx="391" cy="227" r="6" fill="#92e9ff"/>
+</svg>

@@ -1,0 +1,133 @@
+/* Horizon • warm navigation lights, ice-cyan instruments, uninterrupted film frame */
+:root{--sun:#ffad69;--green:#75f3d2;--panel:#0c1622;--line:#a0cced36;--letter:"Bahnschrift","Segoe UI","Microsoft YaHei",sans-serif}
+#orbit.inFront main{position:absolute;inset:0;pointer-events:none}
+#orbit.inFront header,#orbit.inFront footer,#orbit.inFront main>:not(#space):not(#loading),#orbit.inFront #tourDeck{display:none!important}
+#orbit.inFront #space{cursor:default}
+#titleScreen,#school,#reel{position:fixed;z-index:5;inset:0;isolation:isolate;overflow:hidden}
+#titleScreen{--gutter:7.6vw;background:linear-gradient(90deg,rgba(3,8,17,.92),rgba(3,9,20,.60) 23%,transparent 60%),linear-gradient(0deg,#020812bd,transparent 27%,transparent 77%,#03091373);color:#f4faff}
+#titleScreen::before{content:'';position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 17% 53%,#101e32b8,transparent 41%);pointer-events:none}
+#titleScreen .flightMark,.menuPrefs,.menuFoot{display:flex;align-items:center;position:absolute}
+.flightMark{top:6.6%;left:var(--gutter);font:500 clamp(11px,1vw,15px) var(--letter);letter-spacing:.24em;gap:13px;color:#d3dfef}
+.flightMark i,.menuFoot i{display:inline-block;background:#ffb374;width:7px;height:7px;transform:rotate(45deg);box-shadow:0 0 17px #ffac71}
+.flightMark span{opacity:.43}
+.menuPrefs{right:5vw;top:calc(6.6% - 14px);gap:7px}
+.menuPrefs button,#skipFilm{border-radius:50%;background:#0612206e;border-color:#e1f8ff3d;padding:0;width:44px;height:44px}
+.menuPrefs button:hover,#skipFilm:hover{background:#19334f}
+#launchMenu{position:absolute;left:var(--gutter);top:48.5%;transform:translateY(-50%);width:clamp(236px,min(24vw,36vh),420px)}
+#launchMenu h1{font:400 clamp(88px,min(9.5vw,14vh),184px)/1.15 'STSong','SimSun','Songti SC',serif;letter-spacing:.16em;margin:0;text-shadow:0 3px 22px #99d8ff40;white-space:nowrap}
+.logotype{margin:1.7vh 0 0 .38em;font:400 clamp(13px,min(1.43vw,2.4vh),25px)/1 var(--letter);letter-spacing:.732em;color:#d2e8ff}
+.launchButtons{display:grid;margin-top:clamp(30px,7.5vh,96px);gap:5px}
+.launchButtons button{position:relative;height:clamp(44px,6.6vh,74px);justify-content:flex-start;gap:16px;font:400 clamp(17px,min(1.52vw,2.37vh),26px) var(--letter);color:#dce7f2;padding:0 14px 0 27px;border-radius:0;letter-spacing:.1em;text-shadow:0 2px 6px #000a;background:linear-gradient(90deg,#08121f88,transparent);border-left:2px solid #d6e4fe38;transition:padding .23s,color .23s}
+.launchButtons small{color:#ffbd8d;font:400 .63em var(--letter);letter-spacing:.06em}
+.launchButtons .ic{margin-left:auto;width:17px;opacity:0}
+.launchButtons button:is(:focus,:hover){outline:0;background:linear-gradient(90deg,#cc762658,#f2924e17 79%,transparent);border-left:3px solid #ffb979;color:#fff;padding-left:34px}
+.launchButtons button:is(:focus,:hover) .ic{opacity:1;color:#ffc28a}
+.launchButtons button:is(:focus,:hover)::before{position:absolute;content:'';background:#ffbc7a;width:8px;height:8px;left:-5px;transform:rotate(45deg);box-shadow:0 0 20px #ffdba1}
+.menuFoot{justify-content:space-between;bottom:5.3%;left:var(--gutter);right:5vw;color:#dae6f0;font:14px var(--letter);text-shadow:0 2px 4px #000}
+.menuFoot button{padding-inline:0;gap:12px}
+.menuFoot button:hover{color:#ffbf83;background:none}
+.menuFoot button svg{border:1px solid #effbff99;border-radius:50%;width:30px;height:30px;padding:7px;fill:white}
+.menuFoot small,.menuFoot span{font:12px var(--mono);color:#c2cddd;margin-left:6px}
+.menuFoot i{margin-right:10px;width:5px;height:5px}
+#reelShade{position:absolute;inset:0;background:#01030a;pointer-events:none}
+#reel::after{content:'';position:absolute;inset:0;border-block:min(6vh,5vw) solid #02050a;pointer-events:none}
+#skipFilm{position:absolute;top:7%;right:4%;padding:0 16px;width:auto;height:36px;border-radius:20px;color:#fff;font-size:13px;z-index:2;transition:opacity .25s}
+#chapter{position:absolute;bottom:12%;left:7%;text-shadow:0 2px 8px #000,0 0 36px #000;display:grid;gap:6px}
+#chapterNo{color:#fbd5b5;font:500 clamp(11px,1.02vw,20px) var(--letter);letter-spacing:.3em}
+#chapterName{font:400 clamp(28px,3.4vw,76px) 'SimSun','Songti SC',serif;letter-spacing:.22em}
+#filmLine,#learnProgress{bottom:0;left:0;right:0;height:3px;background:var(--sun);transform-origin:left;position:absolute;z-index:2}
+#reel.export #skipFilm,#reel.export #filmLine{display:none}
+#reel::before{content:'';position:absolute;bottom:0;left:0;width:100%;height:36%;background:linear-gradient(0deg,#020712ca,transparent);pointer-events:none}
+#titleScreen .flightMark{font-size:clamp(10px,1vw,15px)}
+@media (max-width:365px){#titleScreen .flightMark{font-size:9px;letter-spacing:.1em}}
+#school{display:flex;flex-direction:column;justify-content:space-between;pointer-events:none}
+#school button{pointer-events:auto}
+.coachBar,#coachPanel{display:flex;gap:25px;align-items:center;padding:0 4.5vw}
+.coachBar{background:linear-gradient(#030917ed,#040b17a8,transparent);height:clamp(78px,13vh,128px);font:500 18px var(--letter);text-shadow:0 2px 6px #000}
+#stageTag{font:14px var(--letter);color:#ffd6b2;border-left:1px solid #fff4;padding-left:20px}
+#quitSchool{margin-left:auto;font-size:14px}
+#markers{position:fixed;inset:0;width:100%;height:100%}
+#coachTelemetry{position:absolute;top:23%;left:4.6vw;display:grid;gap:3px;text-shadow:0 3px 10px #031128}
+#coachTelemetry b{font:500 clamp(21px,2.4vw,35px) var(--letter);margin-bottom:19px}
+#coachTelemetry small{color:#d4e5f5}
+#coachPanel{padding-block:clamp(15px,3.5vh,42px);justify-content:space-between;position:relative;background:linear-gradient(110deg,#07101bf7,#0f1d2ced);border-top:1px solid #bbdeff29;pointer-events:auto}
+#learnProgress{top:0;bottom:auto;box-shadow:0 1px 12px #ffa46588}
+.teacher{display:grid;gap:8px}
+.teacher strong{font:500 clamp(20px,1.8vw,30px) var(--letter)}
+.teacher span{font:14px/1.55 var(--letter);color:#bdd0df}
+#coachButtons{display:flex;align-items:center;gap:10px}
+#coachButtons button{height:52px;background-color:#162433;border:1px solid #bacfe133;touch-action:none}
+#coachButtons #coachGo{background:linear-gradient(105deg,#ffc18a,#ff9d57);min-width:177px;font-size:17px;user-select:none;-webkit-touch-callout:none}
+#coachButtons #coachGo.holding{background:#75edcf}
+#orbit #teach{position:absolute;top:4.6%;left:50%;transform:translateX(-50%);height:37px;background:#0a1220ae;color:#ffe5ca;border:1px solid #ffbe8766;font-size:13px;border-radius:21px}
+#orbit #teach:hover{background:#553626}
+#orbit #teach .ic{width:16px}
+#orbit:is(.pure,.cruising) #teach{display:none}
+#home{cursor:pointer}
+#home:focus-visible{outline:1px solid var(--sun)}
+#orbit header,#tourDeck,footer{background:linear-gradient(110deg,#060d17,#0a1320 52%,#050c16)}
+#orbit header{border-bottom-color:#badbff21}
+#orbit #destination{gap:11px}
+#orbit nav #tourEnter{background:#172a3b88}
+#orbit .mainButton{background:linear-gradient(106deg,#ffc38a,#ff9658);box-shadow:inset 0 1px 0 #fff4,0 2px 20px #d3743218}
+#orbit .mainButton:hover{filter:brightness(1.09)}
+#orbit #readouts .ic,#orbit #tourRead label{color:#bbe3f9}
+#orbit .hud{filter:drop-shadow(0 3px 7px #00132980)}
+#orbit.economy .hud{filter:none}
+#orbit .segmented,#orbit .right button,.transport button:not(.mainButton){background:#121f2f}
+#orbit .segmented button[aria-pressed=true]{background:#283c51}
+#orbit #lesson{font-size:14px;bottom:4.4%;border-color:#ffca946b;background:#061426eb}
+#orbit .shade{background:linear-gradient(90deg,#020817a8,transparent 24%,transparent 78%,#040916b0),linear-gradient(0deg,#030814bc,transparent 28%,transparent 77%,#050a1357)}
+#orbit .views,#orbit .glassPanel{background:#071220a8}
+#orbit #audio,#orbit #displayGear{color:#cfe2f3}
+#orbit.pure #unclean{opacity:.17;transition:opacity .18s}
+#orbit.pure #unclean:is(:focus-visible,:hover){opacity:.85}
+@media(pointer:coarse){#orbit.pure #unclean{opacity:.62}}
+@media(min-width:761px) and (max-width:1130px){#orbit #lesson{font-size:12px;bottom:17%}}
+@media(max-width:760px){
+ #orbit #destination{gap:3px}
+ #orbit #teach{top:17%;height:32px;padding-inline:11px}
+ #orbit .shade{background:linear-gradient(0deg,#020717ee,transparent 36%,transparent 76%,#030815bb)}
+ #coachPanel{padding:17px 5vw max(18px,env(safe-area-inset-bottom));flex-direction:column;gap:12px}
+ .teacher{width:100%;gap:5px}.teacher span{font-size:12px}.teacher strong{font-size:19px}
+ .coachBar{font-size:14px;gap:10px}#stageTag{font-size:12px;padding-left:9px}#quitSchool{font-size:12px;padding:0}
+ #coachButtons{width:100%}#coachButtons button{height:44px;padding:0 12px;font-size:13px}
+ #coachButtons #coachGo{font-size:15px;min-width:0;flex:1}
+ #coachTelemetry{top:13%;display:flex;gap:8px;align-items:baseline;background:#051221ac;padding:5px 10px;border-radius:5px}
+ #coachTelemetry small{font-size:11px}#coachTelemetry b{font-size:16px;margin:0}
+}
+@media(orientation:portrait){
+ #titleScreen{--gutter:8.8vw;background:linear-gradient(0deg,#02050df7,#03071396 43%,transparent 72%,#01061270)}
+ #launchMenu{top:auto;bottom:11.2%;transform:none;width:82vw}
+ #launchMenu h1{font-size:clamp(48px,8.2vh,112px)}
+ .logotype{font-size:clamp(10px,1.45vh,18px);margin-top:5px}
+ .launchButtons{margin-top:3vh;gap:1px}
+ .launchButtons button{height:clamp(36px,5.8vh,66px);font-size:clamp(15px,2.2vh,21px)}
+ .flightMark{font-size:10px;gap:6px;letter-spacing:.13em;top:5%}
+ .menuPrefs{top:calc(5% - 11px);gap:4px}.menuPrefs button{width:32px;height:32px}
+ .menuPrefs .ic{width:16px;height:16px}
+ .menuFoot{font-size:12px;bottom:2%;right:var(--gutter)}.menuFoot small,.menuFoot span{display:none}
+}
+@media(max-height:570px) and (orientation:landscape){
+ #titleScreen{--gutter:6vw}#titleScreen .flightMark{display:none}#launchMenu{top:43%;width:215px}
+ #launchMenu h1{font-size:13vh}.logotype{font-size:2.4vh;margin-top:2px}
+ .launchButtons{margin-top:5vh;gap:1px}.launchButtons button{height:10.4vh;font-size:14px}
+ .menuPrefs button{height:33px;width:33px}.menuPrefs .ic{width:16px}
+ .menuFoot{bottom:2%;font-size:12px}
+ #orbit #teach{top:4%;height:30px;font-size:12px}
+ #coachPanel{flex-direction:row;align-items:center;padding:9px 4vw;gap:12px}
+ .teacher strong{font-size:15px}.teacher span{font-size:11px}.teacher{gap:3px}
+ .coachBar{height:42px;font-size:13px}
+ #coachButtons{width:auto;gap:5px}#coachButtons button{height:37px;font-size:12px;padding:0 8px}
+ #coachButtons #coachGo{min-width:107px;font-size:13px}
+ #coachTelemetry{top:18%;display:grid;background:none}
+ #coachTelemetry b{font-size:16px;margin:0}#coachTelemetry small{font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+#tourDeck .tourLine #tide{color:#bacbff;border:1px solid #baaeff47;background:#29244773;padding-inline:11px}
+#tourDeck .tourLine #tide[aria-pressed=true]{color:#b8fff5;border-color:#91ecdd9c;background:linear-gradient(100deg,#184752,#34235a)}
+#orbit.starlit.cruising #tourDeck{background:linear-gradient(105deg,#07131d,#0c1e30 32%,#19172c)}
+#tourDeck .tourLine #takePhoto{color:#daebf8}
+@media(max-width:990px){#tourDeck #takePhoto span{display:none}#tourDeck .tourLine #tide{padding-inline:6px;gap:3px}}
+@media(max-width:475px){#tourDeck .tourLine #tide{height:29px}#tourDeck .tourLine #takePhoto{padding:0 5px}#tourDeck #routeLabel{min-width:0}#tourDeck .tourLine .spacer{min-width:0}}
+@media(max-width:359px){#tourDeck .tourLine #tide .ic{display:none}#tourDeck .tourLine #tide{padding-inline:7px}#tourDeck #openMap{gap:4px}#tourDeck #routeLabel{margin:0;padding-left:5px}}
