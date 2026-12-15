@@ -1,0 +1,76 @@
+/* Driving controls are sized in the logical landscape viewport, even if
+   the browser itself is locked upright. Leave the middle clear for the road. */
+.driver-pads{display:none}
+.touch .driveMode,.touch #ride{
+ --pedal:clamp(48px,min(15.45cqh,9.9cqw),82px);
+ --space-pad:clamp(8px,2.6cqh,14px);
+ --pair:calc(2 * var(--pedal) + var(--space-pad));
+ --deck-y:max(4.7cqh,calc(5px + env(safe-area-inset-bottom,0px)));
+ --deck-l:max(calc(var(--safe-left,0px) + 6px),5cqw);
+ --deck-r:max(calc(var(--safe-right,0px) + 6px),5cqw);
+ --above:calc(var(--pair) + var(--deck-y) + 2cqh)
+}
+.turned .touch :is(.driveMode,#ride){--deck-y:4.7cqh}
+.touch .driver-pads{
+ position:absolute;left:var(--deck-l);right:var(--deck-r);bottom:var(--deck-y);
+ display:flex;justify-content:space-between;align-items:end;pointer-events:none;
+ --accent:#ffda56;--ink-pad:#091c2b;
+ touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none
+}
+.touch .tour-pads{--accent:#ceff80}
+.driver-pads .pad{
+ background:linear-gradient(160deg,#17334abd,#081323cc);
+ color:white;border:1.5px solid #e6f8ffb3;border-radius:50%;
+ width:var(--pedal);height:var(--pedal);min-width:0;min-height:0;pointer-events:auto;
+ display:flex;flex-direction:column;gap:1px;padding:0;align-items:center;justify-content:center;
+ font-size:clamp(11px,calc(.211 * var(--pedal)),16px);line-height:1.1;
+ box-shadow:0 2px 5px #01081552,inset 0 0 0 3px #e9faf509;
+ touch-action:none;-webkit-touch-callout:none;transition:none
+}
+.driver-pads .pad *{pointer-events:none}
+.driver-pads .pad .icon{width:calc(.36 * var(--pedal));height:calc(.36 * var(--pedal));stroke-width:2.5}
+.driver-pads .pad b{font-weight:800}
+.driver-pads .pad[hidden]{display:none}
+.driver-pads button.pad:active{scale:1}
+.driver-pads .pad:is(:hover,:focus-visible){color:var(--pedal-ink,white);border-color:var(--edge-pad,#e6f8ffb3)}
+.driver-pads .pad[data-pad=gas],.race-pads .pad[data-pad=drift]{--pedal-ink:var(--accent);--edge-pad:var(--accent);color:var(--accent);border-color:var(--accent);background:#142a2cd4}
+.driver-pads .pad[data-pad=nitro]{--pedal-ink:#80faff;--edge-pad:#78faff;color:var(--pedal-ink);border-color:var(--edge-pad);background:#002f43c2}
+.driver-pads [data-pad=nitro] .icon{fill:currentColor}
+.driver-pads .pad[data-pad=brake]{--edge-pad:#ffb09d;border-color:var(--edge-pad);background:#351e2ac4}
+.driver-pads .pedals{display:grid;gap:var(--space-pad);grid-template:repeat(2,var(--pedal))/repeat(2,var(--pedal));grid-template-areas:'drift nitro' 'brake gas'}
+.driver-pads [data-pad=nitro]{grid-area:nitro}
+.driver-pads [data-pad=brake]{grid-area:brake}
+.driver-pads [data-pad=drift]{grid-area:drift}
+.driver-pads [data-pad=gas]{grid-area:gas}
+.auto-drive .pedals{grid-template-areas:'gas nitro' 'brake drift'}
+.auto-drive [data-pad=gas]{opacity:.86}
+.driver-pads .pad.pressed{background:var(--edge-pad,var(--accent));border-color:white;color:var(--ink-pad);box-shadow:0 0 0 3px #ffffff5c,inset 0 0 0 2px #fff7;opacity:1}
+.driver-pads .steering{position:relative;display:flex;gap:var(--space-pad);touch-action:none}
+.arrows .steering{padding-bottom:calc(.2 * var(--pedal))}
+.arrows .pad:is([data-pad=left],[data-pad=right]){height:calc(1.2 * var(--pedal));border-radius:34%}
+.arrows .steering .icon{width:48%;height:48%}
+.arrows .rim{display:none}
+.wheel .steering{width:var(--pair);height:var(--pair);gap:0;background:#0b1a2b85;border-radius:50%;box-shadow:0 2px 7px #0003}
+.wheel .rim{position:absolute;inset:0;width:100%;height:100%;transform:rotate(var(--turn,0deg));pointer-events:none;color:var(--accent)}
+.wheel .steering .pad{position:relative;width:50%;height:100%;border:0;border-radius:0;box-shadow:none;background:none;padding:0 12% 0 0}
+.wheel .steering .pad[data-pad=right]{padding:0 0 0 12%}
+.wheel .steering .pad .icon{width:calc(.43 * var(--pedal));height:calc(.43 * var(--pedal));filter:drop-shadow(0 1px 2px #0e162e)}
+.wheel .steering .pad.pressed{color:var(--accent);background:linear-gradient(90deg,#ffffff42,transparent);border-radius:100% 0 0 100%/50% 0 0 50%}
+.wheel .steering .pad.pressed[data-pad=right]{background:linear-gradient(-90deg,#ffffff42,transparent);border-radius:0 100% 100% 0/0 50% 50% 0}
+.touch #ride #navmap,.touch #ride #speed,.touch .driveMode #w-speed,.touch .driveMode #w-mini{bottom:var(--above)}
+.touch #ride #navmap{width:min(24cqh,130px);left:calc(var(--deck-l) + var(--pair) / 2 - min(12cqh,65px))}
+.touch #ride #speed{width:min(31cqh,168px);right:var(--deck-r)}
+.touch .driveMode #w-mini{left:var(--deck-l);width:min(19cqh,106px);height:min(19cqh,106px)}
+.touch .driveMode #w-speed{right:var(--deck-r)}
+.touch .driveMode #w-speed small{font-size:clamp(9px,2.45cqh,16px)}
+.touch #ride #tip{white-space:normal;padding:.55rem .88rem;font-size:clamp(10px,2.56cqh,16px);max-width:35%}
+.touch #ride #drifting{font-size:clamp(10px,2.7cqh,17px)}
+@container game (max-width:635px){
+ .touch .driveMode #w-speed small{font-size:9px}
+ .touch #ride #tip{max-width:33%;padding-inline:.45rem}
+}
+@container game (max-aspect-ratio:107/100){
+ .touch #ride #tip,.touch #ride #drifting{bottom:var(--above);max-width:56%;font-size:1rem}
+ .touch #ride #speed,.touch #ride #navmap{width:18cqw}
+ .touch #ride #navmap{left:var(--deck-l)}
+}
