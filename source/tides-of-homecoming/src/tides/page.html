@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#0a213e">
+<meta name="color-scheme" content="dark">
+<title>归潮航记 · 引灯归川</title>
+<style>
+@font-face{font-family:Harbor;src:url(data:font/woff2;base64,/* HARBOR */) format("woff2");font-style:normal;font-weight:100 900;font-display:block}
+@font-face{font-family:Brush;src:url(data:font/ttf;base64,/* TYPEFACE */) format("truetype");font-display:swap}
+/* STYLES */
+</style>
+</head>
+<body>
+<main id="game" aria-label="归潮航记">
+  <canvas id="world" aria-label="归潮航记，按住水面行船，按 M 查看海图"></canvas>
+  <section id="hud" hidden>
+    <header id="head">
+      <div class="identity">
+        <h1><span>归潮航记</span><button id="resumeSea" data-act="sailHome">出航</button></h1>
+        <div class="where">
+          <button id="map" class="glass location" data-show="port" aria-label="港区"></button>
+          <button id="switchWorld" class="glass" data-show="hold"></button>
+        </div>
+      </div>
+      <div class="cluster">
+        <button id="purse" class="glass wallet" data-show="workshop" aria-label="渔具铺"></button>
+        <button id="sound" class="glass round" aria-label="声音"></button>
+        <button class="glass round" id="capture" title="观景拍照" aria-label="观景拍照" data-act="photo"></button>
+        <button class="glass round" id="settings" title="设置与玩法" aria-label="设置与玩法" data-show="settings"></button>
+        <div class="cluster-line">
+          <button id="calendar" class="glass" data-show="calendar" hidden></button>
+          <button id="track" class="glass" data-show="guide" hidden></button>
+        </div>
+      </div>
+    </header>
+    <div class="side" id="activityHead" hidden></div>
+    <div id="cupBar" hidden></div>
+    <div id="notify" role="status" hidden></div>
+    <section id="result" aria-live="polite" hidden></section>
+    <div id="playMeter" hidden></div>
+    <nav id="dock" aria-label="钓场操作">
+      <div class="dockside">
+        <button class="tool" id="guide" data-show="guide"></button>
+        <button class="tool" id="tasks" data-show="tasks"></button>
+      </div>
+      <div class="center">
+        <div id="tip"></div>
+        <button id="action" type="button" aria-keyshortcuts="Space" class="cast"></button>
+      </div>
+      <div class="dockside last">
+        <button class="tool" id="tackle"></button>
+        <button class="tool" id="travel" data-show="port"></button>
+      </div>
+    </nav>
+    <div id="special" hidden></div>
+  </section>
+  <div id="camera" hidden>
+    <button class="glass small" data-act="leavePhoto">返回钓场</button>
+    <button class="confirm small" data-act="takePhoto">保存照片</button>
+  </div>
+  <dialog id="sheet" aria-labelledby="sheetTitle">
+    <header class="panelHead">
+      <button class="ghost round" id="panelBack" aria-label="上一页" hidden></button>
+      <h2 id="sheetTitle"></h2>
+      <button id="dismiss" class="ghost round" aria-label="关闭"></button>
+    </header>
+    <div id="paper"></div>
+  </dialog>
+  <div id="boot"><h1>归潮航记</h1><i></i><span id="loadLabel">潮水正在漫上码头</span></div>
+  <input type="file" id="importSong" accept="audio/*,.wav,.mp3,.m4a,.flac,.ogg" hidden>
+  <input type="file" id="importSave" accept="application/json,.json" hidden>
+</main>
+<script>
+'use strict';
+(()=>{
+/* GAME */
+})();
+</script>
+<!-- Original scores with instrument samples from Versilian Studios Chamber Orchestra 2: Community Edition (CC0 1.0), https://github.com/sgossner/VSCO-2-CE -->
+<!-- Font license
+/* LICENSE */
+/* HARBOR LICENSE */
+-->
+</body>
+</html>
